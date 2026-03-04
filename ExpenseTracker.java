@@ -15,7 +15,7 @@ class DBConnection {
     static final String URL =
         "jdbc:mysql://localhost:3306/expense_db?useSSL=false&serverTimezone=UTC";
     static final String USER = "root";
-    static final String PASS = "NewPassword123"; // your MySQL password
+    static final String PASS = "************"; // your MySQL password
 
     public static Connection getConnection() throws Exception {
         // Load MySQL JDBC Driver
@@ -154,4 +154,5 @@ public class ExpenseTracker {
             e.printStackTrace();
         }
     }
+
 }
